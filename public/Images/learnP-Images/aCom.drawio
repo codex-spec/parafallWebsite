@@ -1,0 +1,232 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="25.0.3">
+  <diagram id="6a731a19-8d31-9384-78a2-239565b7b9f0" name="Page-1">
+    <mxGraphModel dx="2607" dy="1418" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1350" value="Weak commonalities" style="ellipse;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=25;fontColor=#000000;align=center;strokeWidth=3;fillColor=#1699D3;strokeColor=none;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="330" y="343.25" width="213.5" height="179.75" as="geometry" />
+        </mxCell>
+        <mxCell id="1351" value="moderate&lt;div&gt;commonalities&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=25;fontColor=#FFFFFF;align=center;strokeWidth=3;fillColor=#F08705;strokeColor=none;gradientColor=none;" parent="1" vertex="1">
+          <mxGeometry x="983.5" y="188.5" width="250" height="169.75" as="geometry" />
+        </mxCell>
+        <mxCell id="1352" value="Strong commanilities" style="ellipse;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=25;fontColor=#000000;align=center;strokeWidth=3;fillColor=#E85642;strokeColor=none;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1692" y="361.5" width="216.5" height="188.25" as="geometry" />
+        </mxCell>
+        <mxCell id="1358" value="Similar traits of&amp;nbsp;&lt;div&gt;other peoples culture&lt;/div&gt;" style="rounded=1;fillColor=#64BBE2;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="130" y="640" width="270" height="96.5" as="geometry" />
+        </mxCell>
+        <mxCell id="1359" style="endArrow=none;strokeWidth=6;strokeColor=#1699D3;html=1;fontSize=25;" parent="1" source="1515" target="1350" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1360" style="endArrow=none;strokeWidth=6;strokeColor=#f08705;html=1;fontSize=25;" parent="1" source="1515" target="1351" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1361" style="endArrow=none;strokeWidth=6;strokeColor=#E85642;html=1;fontSize=25;" parent="1" source="1515" target="1352" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1367" value="Friends of different&lt;div&gt;&amp;nbsp;race &amp;amp; nationality&lt;/div&gt;" style="rounded=1;fillColor=#64BBE2;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontSize=25;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="130" y="200" width="270" height="93.38" as="geometry" />
+        </mxCell>
+        <mxCell id="1374" value="People that work&amp;nbsp;&lt;div&gt;in the&amp;nbsp;&lt;/div&gt;&lt;div&gt;same company&lt;/div&gt;" style="rounded=1;fillColor=#64BBE2;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontSize=25;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="50" y="485" width="257.5" height="103.25" as="geometry" />
+        </mxCell>
+        <mxCell id="1375" value="People of&amp;nbsp;&lt;div&gt;same organization&lt;/div&gt;" style="rounded=1;fillColor=#64BBE2;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontSize=25;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="40" y="343.25" width="240" height="83.25" as="geometry" />
+        </mxCell>
+        <mxCell id="1376" value="other people history&lt;div&gt;&amp;nbsp;that live&amp;nbsp;&lt;/div&gt;&lt;div&gt;in your country&lt;/div&gt;" style="rounded=1;fillColor=#64BBE2;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontSize=25;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="460" y="210" width="300" height="98.25" as="geometry" />
+        </mxCell>
+        <mxCell id="1377" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#64BBE2;html=1;fontSize=25;fontStyle=1;fontColor=#000000;" parent="1" source="1350" target="1376" edge="1">
+          <mxGeometry x="-221.5" y="56.5" width="100" height="100" as="geometry">
+            <mxPoint x="-376.5" y="264.75" as="sourcePoint" />
+            <mxPoint x="-276.5" y="164.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1378" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#64BBE2;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" source="1350" target="1367" edge="1">
+          <mxGeometry x="-221.5" y="56.5" width="100" height="100" as="geometry">
+            <mxPoint x="-376.5" y="264.75" as="sourcePoint" />
+            <mxPoint x="-276.5" y="164.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1386" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#64BBE2;html=1;fontColor=#000000;fontStyle=1;fontSize=25;entryX=0.93;entryY=0.036;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="1350" target="1374" edge="1">
+          <mxGeometry x="-221.5" y="56.5" width="100" height="100" as="geometry">
+            <mxPoint x="-376.5" y="264.75" as="sourcePoint" />
+            <mxPoint x="-276.5" y="164.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1387" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#64BBE2;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" source="1350" target="1375" edge="1">
+          <mxGeometry x="-221.5" y="56.5" width="100" height="100" as="geometry">
+            <mxPoint x="-376.5" y="264.75" as="sourcePoint" />
+            <mxPoint x="-276.5" y="164.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1390" value="&lt;font color=&quot;#000000&quot;&gt;Objects connected&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;to you ethnicity&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f5af58;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#FFFFFF;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="600" y="330" width="256.75" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="1391" value="&lt;font color=&quot;#000000&quot;&gt;People of different ethnicity but&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;similar skin tone i.e. Asians and whites&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f5af58;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#FFFFFF;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="415" y="100" width="563.5" height="78.5" as="geometry" />
+        </mxCell>
+        <mxCell id="1392" value="&lt;font color=&quot;#000000&quot;&gt;Family members of&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;mixed ethnicity&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f5af58;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#FFFFFF;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="978.5" y="20" width="260" height="66.75" as="geometry" />
+        </mxCell>
+        <mxCell id="1393" value="&lt;font&gt;Friends of different ethnicity&lt;/font&gt;" style="rounded=1;fillColor=#f5af58;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="1260" y="100" width="390" height="61.75" as="geometry" />
+        </mxCell>
+        <mxCell id="1394" value="&lt;font color=&quot;#000000&quot;&gt;&lt;b&gt;People of mixed ethnicity&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;b&gt;but 1 in common ethnicity&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f5af58;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#FFFFFF;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="1290" y="200" width="360" height="82.63" as="geometry" />
+        </mxCell>
+        <mxCell id="1395" value="&lt;font color=&quot;#000000&quot;&gt;&lt;b&gt;objects connected&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;b&gt;to your nationality&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f5af58;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#FFFFFF;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="1140" y="367" width="255" height="92.25" as="geometry" />
+        </mxCell>
+        <mxCell id="1402" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F5AF58;html=1;fontSize=25;" parent="1" source="1351" target="1390" edge="1">
+          <mxGeometry x="3.5" y="21.5" width="100" height="100" as="geometry">
+            <mxPoint x="-46.5" y="118.25" as="sourcePoint" />
+            <mxPoint x="53.5" y="18.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1403" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F5AF58;html=1;fontSize=25;" parent="1" source="1351" target="1391" edge="1">
+          <mxGeometry x="3.5" y="21.5" width="100" height="100" as="geometry">
+            <mxPoint x="-46.5" y="118.25" as="sourcePoint" />
+            <mxPoint x="53.5" y="18.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1404" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F5AF58;html=1;fontSize=25;" parent="1" source="1351" target="1392" edge="1">
+          <mxGeometry x="3.5" y="21.5" width="100" height="100" as="geometry">
+            <mxPoint x="-46.5" y="118.25" as="sourcePoint" />
+            <mxPoint x="53.5" y="18.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1405" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F5AF58;html=1;fontSize=25;" parent="1" source="1351" target="1393" edge="1">
+          <mxGeometry x="3.5" y="21.5" width="100" height="100" as="geometry">
+            <mxPoint x="-46.5" y="118.25" as="sourcePoint" />
+            <mxPoint x="53.5" y="18.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1406" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F5AF58;html=1;fontSize=25;" parent="1" source="1351" target="1394" edge="1">
+          <mxGeometry x="3.5" y="21.5" width="100" height="100" as="geometry">
+            <mxPoint x="-46.5" y="118.25" as="sourcePoint" />
+            <mxPoint x="53.5" y="18.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1407" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F5AF58;html=1;fontSize=25;" parent="1" source="1351" target="1395" edge="1">
+          <mxGeometry x="3.5" y="21.5" width="100" height="100" as="geometry">
+            <mxPoint x="-46.5" y="118.25" as="sourcePoint" />
+            <mxPoint x="53.5" y="18.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1411" value="&lt;font&gt;Your pets&lt;/font&gt;" style="rounded=1;fillColor=#f08e81;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="1540" y="610" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="1415" value="&lt;font&gt;people of&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font&gt;same ethnicity&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f08e81;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="1470" y="310" width="222" height="73.25" as="geometry" />
+        </mxCell>
+        <mxCell id="1416" value="&lt;font&gt;people of same&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font&gt;nationality&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f08e81;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="1690" y="180" width="209.75" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="1417" value="&lt;font&gt;Family members&lt;/font&gt;" style="rounded=1;fillColor=#f08e81;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="1930" y="230" width="230" height="63.38" as="geometry" />
+        </mxCell>
+        <mxCell id="1418" value="&lt;font&gt;Own actions&lt;/font&gt;" style="rounded=1;fillColor=#f08e81;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="2000" y="470" width="189.25" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1419" value="friends of&amp;nbsp;&lt;div&gt;same ethnicity&lt;/div&gt;" style="rounded=1;fillColor=#f08e81;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="1899.75" y="578.25" width="210" height="76.5" as="geometry" />
+        </mxCell>
+        <mxCell id="1423" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F08E81;html=1;fontStyle=1;fontColor=#000000;fontSize=25;" parent="1" source="1352" target="1411" edge="1">
+          <mxGeometry x="31" y="106.5" width="100" height="100" as="geometry">
+            <mxPoint x="53.5" y="288.25" as="sourcePoint" />
+            <mxPoint x="153.5" y="188.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1426" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F08E81;html=1;fontStyle=1;fontColor=#000000;fontSize=25;" parent="1" source="1352" target="1415" edge="1">
+          <mxGeometry x="31" y="106.5" width="100" height="100" as="geometry">
+            <mxPoint x="53.5" y="288.25" as="sourcePoint" />
+            <mxPoint x="153.5" y="188.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1427" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F08E81;html=1;fontStyle=1;fontColor=#000000;fontSize=25;" parent="1" source="1352" target="1416" edge="1">
+          <mxGeometry x="31" y="106.5" width="100" height="100" as="geometry">
+            <mxPoint x="53.5" y="288.25" as="sourcePoint" />
+            <mxPoint x="153.5" y="188.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1428" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F08E81;html=1;fontStyle=1;fontColor=#000000;fontSize=25;" parent="1" source="1352" target="1417" edge="1">
+          <mxGeometry x="31" y="106.5" width="100" height="100" as="geometry">
+            <mxPoint x="53.5" y="288.25" as="sourcePoint" />
+            <mxPoint x="153.5" y="188.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1429" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F08E81;html=1;fontStyle=1;fontColor=#000000;fontSize=25;" parent="1" source="1352" target="1418" edge="1">
+          <mxGeometry x="31" y="106.5" width="100" height="100" as="geometry">
+            <mxPoint x="53.5" y="288.25" as="sourcePoint" />
+            <mxPoint x="153.5" y="188.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1430" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F08E81;html=1;fontStyle=1;fontColor=#000000;fontSize=25;" parent="1" source="1352" target="1419" edge="1">
+          <mxGeometry x="31" y="106.5" width="100" height="100" as="geometry">
+            <mxPoint x="53.5" y="288.25" as="sourcePoint" />
+            <mxPoint x="153.5" y="188.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1439" value="&lt;span&gt;&lt;font&gt;people of&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;span&gt;&lt;font&gt;different ethnicity&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;fillColor=#64BBE2;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" vertex="1">
+          <mxGeometry x="435" y="616.5" width="245" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1515" value="Reputation&amp;nbsp;&lt;div&gt;score&amp;nbsp;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;shadow=0;fontFamily=Helvetica;fontSize=25;fontColor=#2F5B7C;align=center;strokeColor=#2F5B7C;strokeWidth=6;fillColor=#FFFFFF;fontStyle=1;gradientColor=none;" parent="1" vertex="1">
+          <mxGeometry x="961" y="676.5" width="270" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="104TM-tIM6dC0J846HSY-1542" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#64BBE2;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" parent="1" source="1350" target="1439" edge="1">
+          <mxGeometry x="-221.5" y="56.5" width="100" height="100" as="geometry">
+            <mxPoint x="406" y="500.25" as="sourcePoint" />
+            <mxPoint x="351" y="585.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1543" value="" style="endArrow=none;html=1;rounded=0;fontSize=25;fontStyle=1;strokeColor=#F08E81;strokeWidth=3;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="FD6LK33mXVgd_fKtQ-Px-1544">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1780" y="660" as="sourcePoint" />
+            <mxPoint x="1790" y="549.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1544" value="&lt;font&gt;&lt;b&gt;Your Peoples history&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F08E81;fontSize=25;" vertex="1" parent="1">
+          <mxGeometry x="1698.5" y="680" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1545" value="&lt;font&gt;&lt;b&gt;Your peoples culture&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F08E81;fontSize=25;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="460" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1546" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F08E81;html=1;fontStyle=1;fontColor=#000000;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=25;" edge="1" parent="1" source="1352" target="FD6LK33mXVgd_fKtQ-Px-1545">
+          <mxGeometry x="31" y="106.5" width="100" height="100" as="geometry">
+            <mxPoint x="1692" y="440" as="sourcePoint" />
+            <mxPoint x="1623" y="523" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1547" value="&lt;font color=&quot;#000000&quot;&gt;&lt;span&gt;people with&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;span&gt;same pet breed&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f5af58;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#FFFFFF;fontStyle=1;fontSize=25;" vertex="1" parent="1">
+          <mxGeometry x="810" y="470" width="216.75" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1548" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F5AF58;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;fontSize=25;" edge="1" parent="1" source="1351" target="FD6LK33mXVgd_fKtQ-Px-1547">
+          <mxGeometry x="3.5" y="21.5" width="100" height="100" as="geometry">
+            <mxPoint x="1030" y="330" as="sourcePoint" />
+            <mxPoint x="896" y="364" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1549" value="&lt;font&gt;Media posts&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font&gt;about your ethnicity&lt;/font&gt;&lt;/div&gt;" style="rounded=1;fillColor=#f08e81;strokeColor=none;strokeWidth=3;shadow=0;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" vertex="1" parent="1">
+          <mxGeometry x="1995" y="343.25" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1550" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#F08E81;html=1;fontStyle=1;fontColor=#000000;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=25;" edge="1" parent="1" target="FD6LK33mXVgd_fKtQ-Px-1549">
+          <mxGeometry x="31" y="106.5" width="100" height="100" as="geometry">
+            <mxPoint x="1901" y="423.13" as="sourcePoint" />
+            <mxPoint x="1995" y="350.13" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1551" value="&lt;font style=&quot;font-size: 35px;&quot;&gt;&lt;b style=&quot;&quot;&gt;The top diagram provides examples of certain things in life that have an impact on your reputation score things that are stronger commonalities have the most impact whereas weak commonalties have the least impact. However all these things in total does effect your entire reputation score which will effect your life in many ways for the years to decades to come. In order to mitigate negative impacts to your reputation score, make sure to monitor and reduce strong and moderate negative commonalities.&lt;/b&gt;&lt;/font&gt;" style="text;strokeColor=none;align=center;fillColor=none;html=1;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="419" y="980" width="1354" height="316.5" as="geometry" />
+        </mxCell>
+        <mxCell id="FD6LK33mXVgd_fKtQ-Px-1552" value="" style="edgeStyle=none;endArrow=none;strokeWidth=3;strokeColor=#64BBE2;html=1;fontColor=#000000;fontStyle=1;fontSize=25;" edge="1" parent="1" source="1350" target="1358">
+          <mxGeometry x="-221.5" y="56.5" width="100" height="100" as="geometry">
+            <mxPoint x="350" y="550" as="sourcePoint" />
+            <mxPoint x="339" y="523" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,90 @@
+
+body {
+    height: 10300px;
+    text-align: center;
+}
+
+li {
+    display: block;
+    font-size: 1.5em;
+}
+
+#introVideoTitle {
+    text-align: center;
+}
+
+#dsfIntroContent {
+    font-size: 1.5em;
+}
+
+.spiritHeader {
+    font-size: 2em;
+}
+
+#ssb {
+    width: 600px;
+    height: 600px;
+    float: center;
+}
+
+.spiritList {
+    font-size: 1.5em;
+}
+
+.videoSection {
+    background-color: gainsboro;
+    height: 700px;
+}
+
+.videoSection p {
+    text-align: center;
+    font-size: 1.25em;
+}
+
+#spiritualTitle {
+    text-align: center;
+    font-size: 2em;
+}
+
+.SpiritualSection p {
+    font-size: 1.5em;
+}
+
+#flowerStructure {
+    width: 600px;
+    height: 600px;
+}
+
+.associationLawSeg p {
+    font-size: 1.5em;
+}
+
+.aCom {
+    width: 1600px;
+    height: 900px;
+}
+
+#blibTitle {
+    font-size: 3em;
+}
+
+.blibR {
+    width: 1400px;
+    height: 1000px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 250px;
+    background-color: rgb(0, 53, 133);
+    height: 300px;
+    color: white;
+}
+
+#ftyear {
+    padding-top: 90px;
+}
+
+footer a {
+    color: red;
+}
